@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7b5e065807dc3e74d4d8c26d9ee4d26e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7b5e065807dc3e74d4d8c26d9ee4d26e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7b5e065807dc3e74d4d8c26d9ee4d26e = L.map(
+                "map_7b5e065807dc3e74d4d8c26d9ee4d26e",
+                {
+                    center: [43.0, 12.5],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c67daa84ec85fe459bd64031c574eab8 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+            var marker_842ba9969487ed34a3e23a5db7bb5599 = L.marker(
+                [45.4408, 12.3155],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_c2b2d4f0899b2b4e07450a0e2554916a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6ac79496da9a3cde9ef9406e599f6be8 = $(`<div id="html_6ac79496da9a3cde9ef9406e599f6be8" style="width: 100.0%; height: 100.0%;"><b>Venezia Comics</b><br>Date: 1-3 March<br>Venezia (Veneto)</div>`)[0];
+            popup_c2b2d4f0899b2b4e07450a0e2554916a.setContent(html_6ac79496da9a3cde9ef9406e599f6be8);
+        
+
+        marker_842ba9969487ed34a3e23a5db7bb5599.bindPopup(popup_c2b2d4f0899b2b4e07450a0e2554916a)
+        ;
+
+        
+    
+    
+            marker_842ba9969487ed34a3e23a5db7bb5599.bindTooltip(
+                `<div>
+                     Venezia Comics
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f80fb1ce199e9b819e0dee439cf3b067 = L.marker(
+                [43.88, 10.775],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_d6b6f45c12e33f5cc566d8d0f92c7c29 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b360c43f879aff84e680e952ff89b9d0 = $(`<div id="html_b360c43f879aff84e680e952ff89b9d0" style="width: 100.0%; height: 100.0%;"><b>Montecatini Gioca</b><br>Date: 7 March<br>Montecatini Terme (Toscana)</div>`)[0];
+            popup_d6b6f45c12e33f5cc566d8d0f92c7c29.setContent(html_b360c43f879aff84e680e952ff89b9d0);
+        
+
+        marker_f80fb1ce199e9b819e0dee439cf3b067.bindPopup(popup_d6b6f45c12e33f5cc566d8d0f92c7c29)
+        ;
+
+        
+    
+    
+            marker_f80fb1ce199e9b819e0dee439cf3b067.bindTooltip(
+                `<div>
+                     Montecatini Gioca
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6f818cf227fe28f3fc497f34b4db0f90 = L.marker(
+                [43.8315, 11.1992],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_00bc2496c28e32fbb21e3634fc027428 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_98aecb872a369a44782a289e3dd2f702 = $(`<div id="html_98aecb872a369a44782a289e3dd2f702" style="width: 100.0%; height: 100.0%;"><b>LiberaLudum</b><br>Date: 7-8 March<br>Sesto Fiorentino (Toscana)</div>`)[0];
+            popup_00bc2496c28e32fbb21e3634fc027428.setContent(html_98aecb872a369a44782a289e3dd2f702);
+        
+
+        marker_6f818cf227fe28f3fc497f34b4db0f90.bindPopup(popup_00bc2496c28e32fbb21e3634fc027428)
+        ;
+
+        
+    
+    
+            marker_6f818cf227fe28f3fc497f34b4db0f90.bindTooltip(
+                `<div>
+                     LiberaLudum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_542ed3a0ffc129f43919213126b3340c = L.marker(
+                [43.0885, 12.4013],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_5a451d40f27d3b60cf35f31da60e05e7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9b7eafa0942121825099be9cb384c2d6 = $(`<div id="html_9b7eafa0942121825099be9cb384c2d6" style="width: 100.0%; height: 100.0%;"><b>PievePlay</b><br>Date: 15 March<br>Ponte San Giovanni (Umbria)</div>`)[0];
+            popup_5a451d40f27d3b60cf35f31da60e05e7.setContent(html_9b7eafa0942121825099be9cb384c2d6);
+        
+
+        marker_542ed3a0ffc129f43919213126b3340c.bindPopup(popup_5a451d40f27d3b60cf35f31da60e05e7)
+        ;
+
+        
+    
+    
+            marker_542ed3a0ffc129f43919213126b3340c.bindTooltip(
+                `<div>
+                     PievePlay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d4ea1411ce5734e31fcda7c0ffca3e1d = L.marker(
+                [45.4064, 11.8768],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_8b5fb6c6794a83ae67268a8f14e33dcf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_98fd1f572dfc9a68736d332c3c689cd1 = $(`<div id="html_98fd1f572dfc9a68736d332c3c689cd1" style="width: 100.0%; height: 100.0%;"><b>BE! Games</b><br>Date: 21-22 March<br>Padova (Veneto)</div>`)[0];
+            popup_8b5fb6c6794a83ae67268a8f14e33dcf.setContent(html_98fd1f572dfc9a68736d332c3c689cd1);
+        
+
+        marker_d4ea1411ce5734e31fcda7c0ffca3e1d.bindPopup(popup_8b5fb6c6794a83ae67268a8f14e33dcf)
+        ;
+
+        
+    
+    
+            marker_d4ea1411ce5734e31fcda7c0ffca3e1d.bindTooltip(
+                `<div>
+                     BE! Games
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a66efe9dc935c6d1a49423a53415fc59 = L.marker(
+                [44.7613, 7.5405],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_8a2f12b6c9ff012fed893111f868ae0a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6f2c201e9a3ecf37c01ea854ab784f2d = $(`<div id="html_6f2c201e9a3ecf37c01ea854ab784f2d" style="width: 100.0%; height: 100.0%;"><b>Granda Games</b><br>Date: 21-22 March<br>Moretta (Piemonte)</div>`)[0];
+            popup_8a2f12b6c9ff012fed893111f868ae0a.setContent(html_6f2c201e9a3ecf37c01ea854ab784f2d);
+        
+
+        marker_a66efe9dc935c6d1a49423a53415fc59.bindPopup(popup_8a2f12b6c9ff012fed893111f868ae0a)
+        ;
+
+        
+    
+    
+            marker_a66efe9dc935c6d1a49423a53415fc59.bindTooltip(
+                `<div>
+                     Granda Games
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_56ce0627dd0b1d295207772ab0712d67 = L.marker(
+                [39.2238, 9.1217],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_0672c6fc653c747df2be1d8a504953f0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4c792750cca7f67dd0f96b39725a354e = $(`<div id="html_4c792750cca7f67dd0f96b39725a354e" style="width: 100.0%; height: 100.0%;"><b>Giocomix</b><br>Date: 28-29 March<br>Cagliari (Sardegna)</div>`)[0];
+            popup_0672c6fc653c747df2be1d8a504953f0.setContent(html_4c792750cca7f67dd0f96b39725a354e);
+        
+
+        marker_56ce0627dd0b1d295207772ab0712d67.bindPopup(popup_0672c6fc653c747df2be1d8a504953f0)
+        ;
+
+        
+    
+    
+            marker_56ce0627dd0b1d295207772ab0712d67.bindTooltip(
+                `<div>
+                     Giocomix
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_36526d52a6ec615c90f4e2265859bbb1 = L.marker(
+                [43.9036, 11.0062],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_b0505180c894f9ffc8317e031d05d632 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_290669feb7799eee4d640e5d752e1201 = $(`<div id="html_290669feb7799eee4d640e5d752e1201" style="width: 100.0%; height: 100.0%;"><b>Hellana Games</b><br>Date: 12 April<br>Agliana (Toscana)</div>`)[0];
+            popup_b0505180c894f9ffc8317e031d05d632.setContent(html_290669feb7799eee4d640e5d752e1201);
+        
+
+        marker_36526d52a6ec615c90f4e2265859bbb1.bindPopup(popup_b0505180c894f9ffc8317e031d05d632)
+        ;
+
+        
+    
+    
+            marker_36526d52a6ec615c90f4e2265859bbb1.bindTooltip(
+                `<div>
+                     Hellana Games
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a482122bd62dac15c830689384b5b3a4 = L.marker(
+                [45.47, 12.27],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_5ec47319aee38caa446a180fb3b64614 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a2bd8e635b2105f2abc1f91a0fa40039 = $(`<div id="html_a2bd8e635b2105f2abc1f91a0fa40039" style="width: 100.0%; height: 100.0%;"><b>Venezia Comics (Forte Marghera)</b><br>Date: 1-3 May<br>Forte Marghera (Veneto)</div>`)[0];
+            popup_5ec47319aee38caa446a180fb3b64614.setContent(html_a2bd8e635b2105f2abc1f91a0fa40039);
+        
+
+        marker_a482122bd62dac15c830689384b5b3a4.bindPopup(popup_5ec47319aee38caa446a180fb3b64614)
+        ;
+
+        
+    
+    
+            marker_a482122bd62dac15c830689384b5b3a4.bindTooltip(
+                `<div>
+                     Venezia Comics (Forte Marghera)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dc9511ea81a1fe3d2cd70dfa78e2f5bd = L.marker(
+                [43.9924, 12.5145],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_2eb643503a709c03d6947c7120907c0c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_80a39fe316f90c1534c063f659857a84 = $(`<div id="html_80a39fe316f90c1534c063f659857a84" style="width: 100.0%; height: 100.0%;"><b>San Marino Game Convention</b><br>Date: 8-10 May<br>Dogana (San Marino)</div>`)[0];
+            popup_2eb643503a709c03d6947c7120907c0c.setContent(html_80a39fe316f90c1534c063f659857a84);
+        
+
+        marker_dc9511ea81a1fe3d2cd70dfa78e2f5bd.bindPopup(popup_2eb643503a709c03d6947c7120907c0c)
+        ;
+
+        
+    
+    
+            marker_dc9511ea81a1fe3d2cd70dfa78e2f5bd.bindTooltip(
+                `<div>
+                     San Marino Game Convention
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5bb58aca6b22a453f9f5851796bf35de = L.marker(
+                [43.88, 10.775],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_f07ddc6503c92b24002206edc81ec9a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5609965952e44a83fdd0a1f88f88b5d7 = $(`<div id="html_5609965952e44a83fdd0a1f88f88b5d7" style="width: 100.0%; height: 100.0%;"><b>Montecatini Gioca</b><br>Date: 9 May<br>Montecatini Terme (Toscana)</div>`)[0];
+            popup_f07ddc6503c92b24002206edc81ec9a2.setContent(html_5609965952e44a83fdd0a1f88f88b5d7);
+        
+
+        marker_5bb58aca6b22a453f9f5851796bf35de.bindPopup(popup_f07ddc6503c92b24002206edc81ec9a2)
+        ;
+
+        
+    
+    
+            marker_5bb58aca6b22a453f9f5851796bf35de.bindTooltip(
+                `<div>
+                     Montecatini Gioca
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_68fc7d37c35b1a67fdc699dc7d7bf8df = L.marker(
+                [45.6669, 12.243],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_6ab235c1fd3e88e2eb1379c3b15f5210 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4c1c82041bb1f42c92b92f495260adaa = $(`<div id="html_4c1c82041bb1f42c92b92f495260adaa" style="width: 100.0%; height: 100.0%;"><b>TreviSoga Estivo</b><br>Date: 10 May<br>Treviso (Veneto)</div>`)[0];
+            popup_6ab235c1fd3e88e2eb1379c3b15f5210.setContent(html_4c1c82041bb1f42c92b92f495260adaa);
+        
+
+        marker_68fc7d37c35b1a67fdc699dc7d7bf8df.bindPopup(popup_6ab235c1fd3e88e2eb1379c3b15f5210)
+        ;
+
+        
+    
+    
+            marker_68fc7d37c35b1a67fdc699dc7d7bf8df.bindTooltip(
+                `<div>
+                     TreviSoga Estivo
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f36b116e2d599b7a2e122450ea59961c = L.marker(
+                [45.4984, 11.5455],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_ac6f9bf40ed9bce5205b65d20f86b76f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9324571020673a07a3edbbc6bc6b77d2 = $(`<div id="html_9324571020673a07a3edbbc6bc6b77d2" style="width: 100.0%; height: 100.0%;"><b>Gioco in Piazza</b><br>Date: 10 May<br>Arcugnano (Veneto)</div>`)[0];
+            popup_ac6f9bf40ed9bce5205b65d20f86b76f.setContent(html_9324571020673a07a3edbbc6bc6b77d2);
+        
+
+        marker_f36b116e2d599b7a2e122450ea59961c.bindPopup(popup_ac6f9bf40ed9bce5205b65d20f86b76f)
+        ;
+
+        
+    
+    
+            marker_f36b116e2d599b7a2e122450ea59961c.bindTooltip(
+                `<div>
+                     Gioco in Piazza
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1e8d0c7e5e8035a8553e75fee2f7f5e5 = L.marker(
+                [39.3098, 16.2536],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_971751673823662c28286db1496ad0cd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_99aee4b9fe4a0651188845155feda069 = $(`<div id="html_99aee4b9fe4a0651188845155feda069" style="width: 100.0%; height: 100.0%;"><b>Cosenza Comics and Games</b><br>Date: 15-17 May<br>Cosenza (Calabria)</div>`)[0];
+            popup_971751673823662c28286db1496ad0cd.setContent(html_99aee4b9fe4a0651188845155feda069);
+        
+
+        marker_1e8d0c7e5e8035a8553e75fee2f7f5e5.bindPopup(popup_971751673823662c28286db1496ad0cd)
+        ;
+
+        
+    
+    
+            marker_1e8d0c7e5e8035a8553e75fee2f7f5e5.bindTooltip(
+                `<div>
+                     Cosenza Comics and Games
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8d5318ec54dbf85bd8469ebb6a494c20 = L.marker(
+                [43.719, 10.947],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_9668d7cfb6ba403d284271b15f40c87e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d66b5addaed32175fdadbcde540da024 = $(`<div id="html_d66b5addaed32175fdadbcde540da024" style="width: 100.0%; height: 100.0%;"><b>Ludicomix</b><br>Date: 16-17 May<br>Empoli (Toscana)</div>`)[0];
+            popup_9668d7cfb6ba403d284271b15f40c87e.setContent(html_d66b5addaed32175fdadbcde540da024);
+        
+
+        marker_8d5318ec54dbf85bd8469ebb6a494c20.bindPopup(popup_9668d7cfb6ba403d284271b15f40c87e)
+        ;
+
+        
+    
+    
+            marker_8d5318ec54dbf85bd8469ebb6a494c20.bindTooltip(
+                `<div>
+                     Ludicomix
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_045c44cb744ee84b942b02362fbec0ab = L.marker(
+                [44.4949, 11.3426],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_214e91ab401c6df6d33296092e6b138d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3015c1d37611e949b00079bd8b90683a = $(`<div id="html_3015c1d37611e949b00079bd8b90683a" style="width: 100.0%; height: 100.0%;"><b>Play - Il Festival del Gioco</b><br>Date: 22-24 May<br>Bologna (Emilia Romagna)</div>`)[0];
+            popup_214e91ab401c6df6d33296092e6b138d.setContent(html_3015c1d37611e949b00079bd8b90683a);
+        
+
+        marker_045c44cb744ee84b942b02362fbec0ab.bindPopup(popup_214e91ab401c6df6d33296092e6b138d)
+        ;
+
+        
+    
+    
+            marker_045c44cb744ee84b942b02362fbec0ab.bindTooltip(
+                `<div>
+                     Play - Il Festival del Gioco
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d1997667b55fcf5b8e6e7768567fe374 = L.marker(
+                [45.384, 11.0445],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_6495914464312d646798d691e7880d48 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_57f4a4b83b756f093b94af53b5def26d = $(`<div id="html_57f4a4b83b756f093b94af53b5def26d" style="width: 100.0%; height: 100.0%;"><b>SanGioco</b><br>Date: 23-24 May<br>San Giovanni Lupatoto (Veneto)</div>`)[0];
+            popup_6495914464312d646798d691e7880d48.setContent(html_57f4a4b83b756f093b94af53b5def26d);
+        
+
+        marker_d1997667b55fcf5b8e6e7768567fe374.bindPopup(popup_6495914464312d646798d691e7880d48)
+        ;
+
+        
+    
+    
+            marker_d1997667b55fcf5b8e6e7768567fe374.bindTooltip(
+                `<div>
+                     SanGioco
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2a525651f4ad62df7f196bf35f01fd13 = L.marker(
+                [46.14, 12.02],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_df6faaae74bbca8fc5f1ad56057c7a35 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_067d92711a1a9f92d901a05c8a81c039 = $(`<div id="html_067d92711a1a9f92d901a05c8a81c039" style="width: 100.0%; height: 100.0%;"><b>Dolomiti Fantasy</b><br>Date: 30-31 May<br>Borgo Valbelluna (Veneto)</div>`)[0];
+            popup_df6faaae74bbca8fc5f1ad56057c7a35.setContent(html_067d92711a1a9f92d901a05c8a81c039);
+        
+
+        marker_2a525651f4ad62df7f196bf35f01fd13.bindPopup(popup_df6faaae74bbca8fc5f1ad56057c7a35)
+        ;
+
+        
+    
+    
+            marker_2a525651f4ad62df7f196bf35f01fd13.bindTooltip(
+                `<div>
+                     Dolomiti Fantasy
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_edd5de9c04e9eabe424d00f225cc27f7 = L.marker(
+                [43.9073, 10.8322],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_7adc2a79b4eb4627cedebea66a8bf86a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ae4a4f180019516b3fb07638c2b74718 = $(`<div id="html_ae4a4f180019516b3fb07638c2b74718" style="width: 100.0%; height: 100.0%;"><b>Serravalle Gioca</b><br>Date: 30-31 May<br>Serravalle Pistoiese (Toscana)</div>`)[0];
+            popup_7adc2a79b4eb4627cedebea66a8bf86a.setContent(html_ae4a4f180019516b3fb07638c2b74718);
+        
+
+        marker_edd5de9c04e9eabe424d00f225cc27f7.bindPopup(popup_7adc2a79b4eb4627cedebea66a8bf86a)
+        ;
+
+        
+    
+    
+            marker_edd5de9c04e9eabe424d00f225cc27f7.bindTooltip(
+                `<div>
+                     Serravalle Gioca
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7e0fb04726fe6ff2c8dbf0ee20854e27 = L.marker(
+                [45.384, 11.0445],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_b6795734a59b51626fc1605e510cd1db = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6db7538f2e02232224d37ffad29822cb = $(`<div id="html_6db7538f2e02232224d37ffad29822cb" style="width: 100.0%; height: 100.0%;"><b>SanGioco</b><br>Date: 30 May - 2 June<br>San Giovanni Lupatoto (Veneto)</div>`)[0];
+            popup_b6795734a59b51626fc1605e510cd1db.setContent(html_6db7538f2e02232224d37ffad29822cb);
+        
+
+        marker_7e0fb04726fe6ff2c8dbf0ee20854e27.bindPopup(popup_b6795734a59b51626fc1605e510cd1db)
+        ;
+
+        
+    
+    
+            marker_7e0fb04726fe6ff2c8dbf0ee20854e27.bindTooltip(
+                `<div>
+                     SanGioco
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_65e5823e889113aec2b708e23c0be604 = L.marker(
+                [37.5079, 15.083],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_5f287e62bef5e43cf75fd4dc6fe69b82 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_59088e0fa2dcf34bf1fac18059dfe11b = $(`<div id="html_59088e0fa2dcf34bf1fac18059dfe11b" style="width: 100.0%; height: 100.0%;"><b>Etna Comics</b><br>Date: 30 May - 2 June<br>Catania (Sicilia)</div>`)[0];
+            popup_5f287e62bef5e43cf75fd4dc6fe69b82.setContent(html_59088e0fa2dcf34bf1fac18059dfe11b);
+        
+
+        marker_65e5823e889113aec2b708e23c0be604.bindPopup(popup_5f287e62bef5e43cf75fd4dc6fe69b82)
+        ;
+
+        
+    
+    
+            marker_65e5823e889113aec2b708e23c0be604.bindTooltip(
+                `<div>
+                     Etna Comics
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_29045f2789136bdcbaa6702085c5a4d2 = L.marker(
+                [45.7244, 11.6798],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_557b629b8356ae83d6492aa31df7afbb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_957a5e7bf13af969c3f987e8d420dec6 = $(`<div id="html_957a5e7bf13af969c3f987e8d420dec6" style="width: 100.0%; height: 100.0%;"><b>Nove in Gioco</b><br>Date: 7 June<br>Nove (Veneto)</div>`)[0];
+            popup_557b629b8356ae83d6492aa31df7afbb.setContent(html_957a5e7bf13af969c3f987e8d420dec6);
+        
+
+        marker_29045f2789136bdcbaa6702085c5a4d2.bindPopup(popup_557b629b8356ae83d6492aa31df7afbb)
+        ;
+
+        
+    
+    
+            marker_29045f2789136bdcbaa6702085c5a4d2.bindTooltip(
+                `<div>
+                     Nove in Gioco
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_14f2285a58addef337286903afab32db = L.marker(
+                [42.288, 12.4093],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_8b1870b031847367b668566499f135b9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_03b573bc06daf8942601bdd9c035c480 = $(`<div id="html_03b573bc06daf8942601bdd9c035c480" style="width: 100.0%; height: 100.0%;"><b>Civitonix</b><br>Date: 13-14 June<br>Civita Castellana (Lazio)</div>`)[0];
+            popup_8b1870b031847367b668566499f135b9.setContent(html_03b573bc06daf8942601bdd9c035c480);
+        
+
+        marker_14f2285a58addef337286903afab32db.bindPopup(popup_8b1870b031847367b668566499f135b9)
+        ;
+
+        
+    
+    
+            marker_14f2285a58addef337286903afab32db.bindTooltip(
+                `<div>
+                     Civitonix
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e80e20d690202e015c8e04f70fa9a94f = L.marker(
+                [45.7753, 12.0433],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_ea88512163151ffa021d4f8d7091fb2a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4d3d001959dbf1e144f57db10a3fef75 = $(`<div id="html_4d3d001959dbf1e144f57db10a3fef75" style="width: 100.0%; height: 100.0%;"><b>Montegames & Co.Mix</b><br>Date: 14 June<br>Montebelluna (Veneto)</div>`)[0];
+            popup_ea88512163151ffa021d4f8d7091fb2a.setContent(html_4d3d001959dbf1e144f57db10a3fef75);
+        
+
+        marker_e80e20d690202e015c8e04f70fa9a94f.bindPopup(popup_ea88512163151ffa021d4f8d7091fb2a)
+        ;
+
+        
+    
+    
+            marker_e80e20d690202e015c8e04f70fa9a94f.bindTooltip(
+                `<div>
+                     Montegames & Co.Mix
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_43a66cfe5ce094a0f4f3a13933655b24 = L.marker(
+                [41.9028, 12.4964],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_3707beffb074596537b82d3e2dc11c26 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f642fe69be1ba22a7fc4c48b38228ef3 = $(`<div id="html_f642fe69be1ba22a7fc4c48b38228ef3" style="width: 100.0%; height: 100.0%;"><b>Pendracon</b><br>Date: 20-21 June<br>Roma (Lazio)</div>`)[0];
+            popup_3707beffb074596537b82d3e2dc11c26.setContent(html_f642fe69be1ba22a7fc4c48b38228ef3);
+        
+
+        marker_43a66cfe5ce094a0f4f3a13933655b24.bindPopup(popup_3707beffb074596537b82d3e2dc11c26)
+        ;
+
+        
+    
+    
+            marker_43a66cfe5ce094a0f4f3a13933655b24.bindTooltip(
+                `<div>
+                     Pendracon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_79b3e8fbd4003d43ef82396a4bbbf1dc = L.marker(
+                [42.4207, 12.1077],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_b99c2d0f7a10f3f6aec5dbbe95dec9ac = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e4f1d9589c86d0b1d7efa12b7a8939ea = $(`<div id="html_e4f1d9589c86d0b1d7efa12b7a8939ea" style="width: 100.0%; height: 100.0%;"><b>Ludika 1243</b><br>Date: 1-5 July<br>Viterbo (Lazio)</div>`)[0];
+            popup_b99c2d0f7a10f3f6aec5dbbe95dec9ac.setContent(html_e4f1d9589c86d0b1d7efa12b7a8939ea);
+        
+
+        marker_79b3e8fbd4003d43ef82396a4bbbf1dc.bindPopup(popup_b99c2d0f7a10f3f6aec5dbbe95dec9ac)
+        ;
+
+        
+    
+    
+            marker_79b3e8fbd4003d43ef82396a4bbbf1dc.bindTooltip(
+                `<div>
+                     Ludika 1243
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_004eaab7bd459f8ffdeb2d384371c547 = L.marker(
+                [42.1025, 12.1756],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_5dec1c289525b5e97371f7970da7be21 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f3a050de82c8d940e793284fab66a7b3 = $(`<div id="html_f3a050de82c8d940e793284fab66a7b3" style="width: 100.0%; height: 100.0%;"><b>RollFest</b><br>Date: 10-12 July<br>Bracciano (Lazio)</div>`)[0];
+            popup_5dec1c289525b5e97371f7970da7be21.setContent(html_f3a050de82c8d940e793284fab66a7b3);
+        
+
+        marker_004eaab7bd459f8ffdeb2d384371c547.bindPopup(popup_5dec1c289525b5e97371f7970da7be21)
+        ;
+
+        
+    
+    
+            marker_004eaab7bd459f8ffdeb2d384371c547.bindTooltip(
+                `<div>
+                     RollFest
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_963aba00b8aac2e4c14729b5e02fd9d3 = L.marker(
+                [43.783, 10.9235],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_49de0179e8aab6e643be5743df419112 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5e2ff6ef2302c40c46c42c0c5ab7cd78 = $(`<div id="html_5e2ff6ef2302c40c46c42c0c5ab7cd78" style="width: 100.0%; height: 100.0%;"><b>Festa Dell'Unicorno</b><br>Date: 10-12 July<br>Vinci (Toscana)</div>`)[0];
+            popup_49de0179e8aab6e643be5743df419112.setContent(html_5e2ff6ef2302c40c46c42c0c5ab7cd78);
+        
+
+        marker_963aba00b8aac2e4c14729b5e02fd9d3.bindPopup(popup_49de0179e8aab6e643be5743df419112)
+        ;
+
+        
+    
+    
+            marker_963aba00b8aac2e4c14729b5e02fd9d3.bindTooltip(
+                `<div>
+                     Festa Dell'Unicorno
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1872017c43199b3d495b6c6315b34d26 = L.marker(
+                [45.737, 7.3201],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_3ced8622f6c36fe3f123a6e5ababbc7d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_554cfeb1abb978e2f8bb160ba62ab15f = $(`<div id="html_554cfeb1abb978e2f8bb160ba62ab15f" style="width: 100.0%; height: 100.0%;"><b>GiocAosta</b><br>Date: 7-10 August<br>Aosta (Valle d'Aosta)</div>`)[0];
+            popup_3ced8622f6c36fe3f123a6e5ababbc7d.setContent(html_554cfeb1abb978e2f8bb160ba62ab15f);
+        
+
+        marker_1872017c43199b3d495b6c6315b34d26.bindPopup(popup_3ced8622f6c36fe3f123a6e5ababbc7d)
+        ;
+
+        
+    
+    
+            marker_1872017c43199b3d495b6c6315b34d26.bindTooltip(
+                `<div>
+                     GiocAosta
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0c0fc06fee8261e8423192ccfe334e68 = L.marker(
+                [45.3893, 11.3843],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_6a437846ff28d26571484d04c433635c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fda417a881abfe8cfe8d2f75a9a59ab0 = $(`<div id="html_fda417a881abfe8cfe8d2f75a9a59ab0" style="width: 100.0%; height: 100.0%;"><b>GiocaLonigo</b><br>Date: 29-30 August<br>Lonigo (Veneto)</div>`)[0];
+            popup_6a437846ff28d26571484d04c433635c.setContent(html_fda417a881abfe8cfe8d2f75a9a59ab0);
+        
+
+        marker_0c0fc06fee8261e8423192ccfe334e68.bindPopup(popup_6a437846ff28d26571484d04c433635c)
+        ;
+
+        
+    
+    
+            marker_0c0fc06fee8261e8423192ccfe334e68.bindTooltip(
+                `<div>
+                     GiocaLonigo
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c8c496a7a1de65479d53e40af924c655 = L.marker(
+                [43.842, 10.5027],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_648e94592c424e76e42d97bb16c2cbdb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_570f63a4106cef944f53e5cbe973e71b = $(`<div id="html_570f63a4106cef944f53e5cbe973e71b" style="width: 100.0%; height: 100.0%;"><b>Lucca Comics & Games</b><br>Date: 28 Oct - 1 Nov<br>Lucca (Toscana)</div>`)[0];
+            popup_648e94592c424e76e42d97bb16c2cbdb.setContent(html_570f63a4106cef944f53e5cbe973e71b);
+        
+
+        marker_c8c496a7a1de65479d53e40af924c655.bindPopup(popup_648e94592c424e76e42d97bb16c2cbdb)
+        ;
+
+        
+    
+    
+            marker_c8c496a7a1de65479d53e40af924c655.bindTooltip(
+                `<div>
+                     Lucca Comics & Games
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3eabe524e0130ca6eeaada02273bd845 = L.marker(
+                [45.491, 9.295],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_6cdd9153148df7f0f682451a3a67ed79 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a1fe7fc439c9616558873bc9d4a7f860 = $(`<div id="html_a1fe7fc439c9616558873bc9d4a7f860" style="width: 100.0%; height: 100.0%;"><b>Milano Wargames</b><br>Date: 22 November<br>Segrate (Lombardia)</div>`)[0];
+            popup_6cdd9153148df7f0f682451a3a67ed79.setContent(html_a1fe7fc439c9616558873bc9d4a7f860);
+        
+
+        marker_3eabe524e0130ca6eeaada02273bd845.bindPopup(popup_6cdd9153148df7f0f682451a3a67ed79)
+        ;
+
+        
+    
+    
+            marker_3eabe524e0130ca6eeaada02273bd845.bindTooltip(
+                `<div>
+                     Milano Wargames
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4d50df8cda5061610fdc055c2dd814d7 = L.marker(
+                [45.4642, 9.19],
+                {}
+            ).addTo(map_7b5e065807dc3e74d4d8c26d9ee4d26e);
+        
+    
+        var popup_9c7e7e19b3efced13897a854613358d2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_522e59bdd5c19e63cf262de671960a05 = $(`<div id="html_522e59bdd5c19e63cf262de671960a05" style="width: 100.0%; height: 100.0%;"><b>Milan Games Week</b><br>Date: 27-29 November<br>Milano (Lombardia)</div>`)[0];
+            popup_9c7e7e19b3efced13897a854613358d2.setContent(html_522e59bdd5c19e63cf262de671960a05);
+        
+
+        marker_4d50df8cda5061610fdc055c2dd814d7.bindPopup(popup_9c7e7e19b3efced13897a854613358d2)
+        ;
+
+        
+    
+    
+            marker_4d50df8cda5061610fdc055c2dd814d7.bindTooltip(
+                `<div>
+                     Milan Games Week
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
